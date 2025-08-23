@@ -2,6 +2,42 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+# Frontend Overview
+
+## Technologies
+- **React**: Main frontend library (v19.1.0)
+- **FullCalendar**: Calendar visualization (daygrid, timegrid, interaction)
+- **Axios**: API integration for data fetching
+- **Lucide React**: Icon library for UI elements
+- **CSS**: Custom styling with dark/light mode support
+
+## Architecture
+The frontend follows a component-based architecture with:
+- **App.js**: Main container component with routing logic
+- **EventDetailModal.js**: Reusable component for displaying event details
+- **CSS Modules**: For component styling and theme management
+
+## Features
+- **Dashboard**: Statistics and overview of upcoming/recent events
+- **Calendar View**: Interactive calendar for event visualization
+- **Contest Listing**: Filterable contest table with details
+- **Internship Section**: Separate view for internship opportunities
+- **Dark/Light Mode**: Theme toggle with persistent preferences
+- **Event Management**: Add, view, and delete events
+- **Search & Filtering**: Filter events by category, date range, and keywords
+- **External Integrations**: Add events to Google Calendar
+
+## State Management
+- React Hooks for state management (useState, useEffect)
+- State organization by feature (events, filters, UI state)
+- API integration with custom hooks for data fetching
+
+## API Integration
+- Backend connection to `http://127.0.0.1:8000`
+- Event fetching with pagination
+- Contest refresh functionality
+- CRUD operations for events
+
 ## Available Scripts
 
 In the project directory, you can run:
