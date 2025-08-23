@@ -68,13 +68,13 @@ function App() {
     }
   };
 
-  const refreshContests = async (daysBack = 10) => {
+  const refreshContests = async () => {
     setLoading(true);
     try {
       const response = await axios.get(`${API_BASE}/refresh-contests`, {
         params: {
           limit: 300,
-          days_ago: daysBack
+          days_ago: 10
         }
       });
       showMessage(`Added ${response.data.added} contests (${response.data.total_fetched} fetched). ${response.data.time_range}`, 'success');
